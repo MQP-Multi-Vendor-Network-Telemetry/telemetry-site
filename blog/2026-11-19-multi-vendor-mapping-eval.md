@@ -5,6 +5,10 @@ description: We generated Cisco and Nokia telemetry from their published YANG mo
 authors: [nathan]
 tags: [pipeline, mapping-llm, evaluation]
 date: 2026-11-19
+# Hidden 2026-12-04 while its claims are re-checked. A draft shows up in
+# `npm start` but not in the built site. Remove this line to publish it again,
+# and restore the links to it in src/pages/index.tsx and docs/pipeline.mdx.
+draft: true
 ---
 
 *Work from 2026-11-17 to 2026-11-19, on the telemetry pipeline's mapping LLM.*

@@ -77,7 +77,15 @@ const PRODUCTS: Product[] = [
   },
 ];
 
-const STATUS = [
+// A status card shows a "read more" link only when `link` is set.
+type Status = {
+  tone: 'good' | 'info' | 'warn';
+  label: string;
+  text: string;
+  link?: {to: string; label: string};
+};
+
+const STATUS: Status[] = [
   {
     tone: 'good',
     label: 'Working',
@@ -87,7 +95,6 @@ const STATUS = [
     tone: 'info',
     label: 'Testing',
     text: "The mapping LLM, on Cisco and Nokia records generated from the vendors' published YANG models, since we can't plug those switches in.",
-    link: {to: '/devlog/multi-vendor-mapping-eval', label: 'Read the results'},
   },
   {
     tone: 'warn',
